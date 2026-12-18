@@ -64,7 +64,7 @@ jobs:
           route: direct
           default-branch: ${{ github.event.repository.default_branch }}
           ci-workflow: "CI"
-          after-apply: "cargo +1.90.0 generate-lockfile --offline"
+          after-apply: "env CARGO_REGISTRIES_FIXTURE_INDEX=sparse+http://127.0.0.1:15473/crates/index/ cargo +1.90.0 generate-lockfile --offline"
 
   start:
     name: Start
