@@ -1,0 +1,39 @@
+## Fresh registries interview
+- targets — Where do people get what this repository releases?
+- github_release_builds — Name a build, its build runner and optionally a different smoke runner (empty to finish)
+- github_release_archives — Name a build and the archive among its files for the template to extract before its smoke test (empty to finish)
+- github_release_recipe — Which action builds the GitHub Release's files for one build?
+- github_release_smoke_recipe — Which action installs and tests the GitHub Release's files for one build?
+- github_release_rehearse — Rehearse the builds and their smoke tests on pull requests and every week?
+- crates_io_packages — Name a crate the release publishes to crates.io (empty to finish)
+- crates_io_from_release — Do the crates download files from the GitHub Release when they build or install?
+- npm_packages — Name a package the release publishes to npm (empty to finish)
+- npm_from_release — Do the npm packages download files from the GitHub Release when they install?
+- npm_stand_in — Smoke test the npm packages through a stand-in registry?
+- github_action_from_release — Does the Action install its release's files from the GitHub Release?
+- github_action_smoke_inputs — Enter an Action smoke test input as name=value (empty to finish)
+- announce — Announce each release once every target serves it?
+- hooks — Name a workflow of this repository's own to run in each release as a release hook (empty to finish)
+- after_apply — Which command brings files that follow the versions, such as a lockfile, up to date? (empty for none)
+- ci_workflow — Which workflow builds and tests each push to the default branch?
+- requires_pull_requests — Does the default branch require a pull request for every change?
+
+## Fresh homebrew interview
+- targets — Where do people get what this repository releases?
+- github_release_builds — Name a build, its build runner and optionally a different smoke runner (empty to finish)
+- github_release_archives — Name a build and the archive among its files for the template to extract before its smoke test (empty to finish)
+- github_release_recipe — Which action builds the GitHub Release's files for one build?
+- github_release_smoke_recipe — Which action installs and tests the GitHub Release's files for one build?
+- github_release_rehearse — Rehearse the builds and their smoke tests on pull requests and every week?
+- npm_packages — Name a package the release publishes to npm (empty to finish)
+- npm_from_release — Do the npm packages download files from the GitHub Release when they install?
+- npm_stand_in — Smoke test the npm packages through a stand-in registry?
+- homebrew_formula — Where is the formula in the tap?
+- homebrew_formula_recipe — Which action writes the Homebrew formula?
+- homebrew_from_release — Does the formula download its files from the GitHub Release?
+- homebrew_tap — Which GitHub repository is the Homebrew tap?
+- announce — Announce each release once every target serves it?
+- hooks — Name a workflow of this repository's own to run in each release as a release hook (empty to finish)
+- after_apply — Which command brings files that follow the versions, such as a lockfile, up to date? (empty for none)
+- ci_workflow — Which workflow builds and tests each push to the default branch?
+- requires_pull_requests — Does the default branch require a pull request for every change?
