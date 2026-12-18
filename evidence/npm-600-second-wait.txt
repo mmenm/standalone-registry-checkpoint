@@ -1,0 +1,193 @@
+npm notice
+npm notice 📦  @fixture/one@0.1.0
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/one
+npm notice version: 0.1.0
+npm notice filename: fixture-one-0.1.0.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: 31b18af5ef9b31e07e43e36f5743bcc25b158594
+npm notice integrity: sha512-X2OIQ+kgA4IkN[...]ixzpydHTPUtkw==
+npm notice total files: 2
+npm notice
+fixture-one-0.1.0.tgz
+npm notice
+npm notice 📦  @fixture/two@0.1.0
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/two
+npm notice version: 0.1.0
+npm notice filename: fixture-two-0.1.0.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: a4b1e32f42283e143a21cdae7e95409fc8bc1ff5
+npm notice integrity: sha512-JSf29zFHIaDng[...]glyoj4ZgCb4LA==
+npm notice total files: 2
+npm notice
+fixture-two-0.1.0.tgz
+npm notice
+npm notice 📦  @fixture/one@0.1.0
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/one
+npm notice version: 0.1.0
+npm notice filename: fixture-one-0.1.0.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: 31b18af5ef9b31e07e43e36f5743bcc25b158594
+npm notice integrity: sha512-X2OIQ+kgA4IkN[...]ixzpydHTPUtkw==
+npm notice total files: 2
+npm notice
+npm notice Publishing to http://127.0.0.1:35449/npm/ with tag latest and public access
++ @fixture/one@0.1.0
+Published @fixture/one@0.1.0 with the tag latest.
+npm notice
+npm notice 📦  @fixture/two@0.1.0
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/two
+npm notice version: 0.1.0
+npm notice filename: fixture-two-0.1.0.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: a4b1e32f42283e143a21cdae7e95409fc8bc1ff5
+npm notice integrity: sha512-JSf29zFHIaDng[...]glyoj4ZgCb4LA==
+npm notice total files: 2
+npm notice
+npm notice Publishing to http://127.0.0.1:35449/npm/ with tag latest and public access
++ @fixture/two@0.1.0
+Published @fixture/two@0.1.0 with the tag latest.
+The fixture accepted both tarballs. Begin the production 600-second wait at five-second intervals.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+npm does not list @fixture/one@0.1.0 yet: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404.
+::error::npm did not serve @fixture/one@0.1.0 within 600 seconds of the first read: http://127.0.0.1:35449/npm/%40fixture%2Fone answered HTTP 404. Re-run the failed jobs of the release's run to wait again.
+npm serves @fixture/one@0.1.0 with the staged tarball, 0.04 seconds after the first read.
+npm serves @fixture/two@0.1.0 with the staged tarball, 0.08 seconds after the first read.
+Re-running the wait completed after the fixture made the accepted version visible. Both original uploads remained the only writes.

@@ -3,7 +3,7 @@ import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { startRegistry } from "./registry.mjs";
+import { startRegistry } from "../fixture/registry.mjs";
 
 const registry = await startRegistry({ loseFirstReply: ["@fixture/one"] });
 const work = resolve("timeout-files");
