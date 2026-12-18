@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4
+
+### Fixes
+
+- Release the same scratch change under a newer version after Abandon.
+
 ## 0.1.3
 
 ### Fixes
