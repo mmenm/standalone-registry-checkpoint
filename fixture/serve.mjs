@@ -7,11 +7,15 @@ const version = JSON.parse(readFileSync("npm/one/package.json", "utf8")).version
 const publish = kind.endsWith("-publish");
 const npm = kind.startsWith("npm");
 const options = npm
-  ? { delay: mode === "timeout" ? (process.env.GITHUB_RUN_ATTEMPT === "1" ? 900 : 0) : 55, tarballDelay: mode === "timeout" ? 0 : 70 }
+  ? { delay: mode === "timeout" && process.env.GITHUB_RUN_ATTEMPT === "1" ? 900 : 0 }
   : { delay: 12, cargoDelay: 0 };
 const registry = await startRegistry({ ...options, port: 15473 });
 const npmPackages = ["@fixture/one", "@fixture/two"];
 const crates = ["fixture-core", "fixture-cli"];
+if (mode === "mismatch" && kind === "npm-publish") {
+  registry.seedNpm("@fixture/one", version, Buffer.from("other fixture bytes"));
+}
+
 
 if (state && existsSync(state)) {
   for (const { name, bytes, at } of JSON.parse(readFileSync(state, "utf8"))) {

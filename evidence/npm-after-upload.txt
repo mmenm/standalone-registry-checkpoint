@@ -1,0 +1,38 @@
+npm notice
+npm notice 📦  @fixture/one@0.1.1
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/one
+npm notice version: 0.1.1
+npm notice filename: fixture-one-0.1.1.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: 488bca9602d1727a1c557601933cdb9698d5af57
+npm notice integrity: sha512-xYnZgeLOrWihA[...]6PyWMVRmStGQQ==
+npm notice total files: 2
+npm notice
+fixture-one-0.1.1.tgz
+npm notice
+npm notice 📦  @fixture/one@0.1.1
+npm notice Tarball Contents
+npm notice 24B index.js
+npm notice 192B package.json
+npm notice Tarball Details
+npm notice name: @fixture/one
+npm notice version: 0.1.1
+npm notice filename: fixture-one-0.1.1.tgz
+npm notice package size: 265 B
+npm notice unpacked size: 216 B
+npm notice shasum: 488bca9602d1727a1c557601933cdb9698d5af57
+npm notice integrity: sha512-xYnZgeLOrWihA[...]6PyWMVRmStGQQ==
+npm notice total files: 2
+npm notice
+npm notice Publishing to http://127.0.0.1:35625/npm/ with tag latest and public access
+npm error code E500
+npm error 500 Internal Server Error - PUT http://127.0.0.1:35625/npm/@fixture%2fone - injected lost reply
+::error::npm publish of @fixture/one@0.1.1 failed.
+@fixture/one@0.1.1 is already on npm with the staged tarball's integrity, so it is not published again.
+npm serves @fixture/one@0.1.1 with the staged tarball, 0.04 seconds after the first read.
+Verified one accepted upload, an initial publisher failure, no second upload, and matching served bytes.

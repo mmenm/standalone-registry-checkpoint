@@ -154,7 +154,16 @@ jobs:
               echo "::error::cargo package wrote ${#files[@]} crate files for $crate."
               exit 1
             fi
-            cp "${files[0]}" "$STAGED/crates-io/"
+            if [[ "$(cat fixture/mode)" == mismatch && "$crate" == fixture-cli ]]; then
+              output="$STAGED/crates-io/${files[0]##*/}"
+              gzip -dc -- "${files[0]}" | gzip -n -1 > "$output"
+              if cmp -s "${files[0]}" "$output"; then
+                echo 'Fault injection must change the compressed bytes.'
+                exit 1
+              fi
+            else
+              cp "${files[0]}" "$STAGED/crates-io/"
+            fi
           done
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: contains(fromJSON(env.TARGETS), 'npm')

@@ -150,7 +150,7 @@ jobs:
           VERSION: ${{ needs.download.outputs.version }}
           STAGED: ${{ inputs.staged }}
           # Every five seconds, within ten minutes for all the packages.
-          WAIT_SECONDS: 20
+          WAIT_SECONDS: 600
           POLL_SECONDS: 5
         run: |
           mkdir -p "$RUNNER_TEMP/fixture-npm-state"
