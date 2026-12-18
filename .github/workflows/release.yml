@@ -103,6 +103,19 @@ jobs:
       step: "smoked:npm"
       staged: ${{ needs.build.outputs.staged }}
 
+  smoke-homebrew:
+    needs: [claim, build]
+    if: >-
+      !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
+      fromJSON(inputs.plan).targets['homebrew'].kind == 'homebrew'
+    permissions:
+      contents: write # GitHub lists draft releases only to callers with push access.
+    uses: ./.github/workflows/smoke.yml
+    with:
+      release: ${{ inputs.release }}
+      step: "smoked:homebrew"
+      staged: ${{ needs.build.outputs.staged }}
+
   smoke-github-action-major-tag:
     needs: [claim, build]
     if: >-
@@ -117,7 +130,7 @@ jobs:
       staged: ${{ needs.build.outputs.staged }}
 
   publish-github-release:
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
       fromJSON(inputs.plan).targets['github-release'].kind == 'github-release'
@@ -129,7 +142,7 @@ jobs:
       staged: ${{ needs.build.outputs.staged }}
 
   publish-crates-io:
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
       fromJSON(inputs.plan).targets['crates-io'].kind == 'crates-io'
@@ -142,7 +155,7 @@ jobs:
       staged: ${{ needs.build.outputs.staged }}
 
   publish-npm:
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
       fromJSON(inputs.plan).targets['npm'].kind == 'npm'
@@ -154,8 +167,22 @@ jobs:
       release: ${{ inputs.release }}
       staged: ${{ needs.build.outputs.staged }}
 
+  publish-homebrew:
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag, publish-github-release]
+    if: >-
+      !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
+      fromJSON(inputs.plan).targets['homebrew'].kind == 'homebrew'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/publish-homebrew.yml
+    with:
+      release: ${{ inputs.release }}
+      staged: ${{ needs.build.outputs.staged }}
+    secrets:
+      FORMULAE_PUBLISH_KEY: ${{ secrets.FORMULAE_PUBLISH_KEY }}
+
   publish-github-action-major-tag:
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
       fromJSON(inputs.plan).targets['github-action-major-tag'].kind == 'github-action-major-tag'
@@ -167,7 +194,7 @@ jobs:
       commit: ${{ needs.build.outputs.commit }}
 
   hook-install:
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag, publish-npm, publish-crates-io]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag, publish-npm, publish-crates-io]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success' &&
       fromJSON(inputs.plan).hooks['install'].release_unit == 'fixture'
@@ -177,7 +204,7 @@ jobs:
 
   end:
     name: End the release
-    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-github-action-major-tag, publish-github-release, publish-crates-io, publish-npm, publish-github-action-major-tag, hook-install]
+    needs: [claim, build, smoke-github-release, smoke-crates-io, smoke-npm, smoke-homebrew, smoke-github-action-major-tag, publish-github-release, publish-crates-io, publish-npm, publish-homebrew, publish-github-action-major-tag, hook-install]
     if: >-
       !failure() && !cancelled() && needs.claim.outputs.claimed == 'true' && needs.build.result == 'success'
     runs-on: ubuntu-latest

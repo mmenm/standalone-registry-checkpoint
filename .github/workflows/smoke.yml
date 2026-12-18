@@ -69,6 +69,15 @@ jobs:
             npm)
               files="$(jq -c --arg version "$version" '.consumer_path.packages | map(ltrimstr("@") | sub("/"; "-") | . + "-" + $version + ".tgz")' <<<"$settings")"
               ;;
+            homebrew)
+              files="$(jq -c '[.consumer_path.path | split("/") | last]' <<<"$settings")"
+              # The formula installs the GitHub Release's archives: this
+              # release's staged ones when it carries the GitHub Release, and
+              # otherwise those an earlier release published.
+              if jq -e 'index("github-release") != null' <<<"$TARGETS" >/dev/null; then
+                archives=true
+              fi
+              ;;
             github-action-major-tag) archives=false ;;
             *) echo "::error::Unsupported smoke target $target."; exit 1 ;;
           esac
@@ -171,7 +180,6 @@ jobs:
           VERSION: ${{ needs.download.outputs.version }}
         run: |
           source fixture/start.sh crates-smoke
-          # The fixture's package names never resolve against crates.io.
           cp .github/actions/intentional-release/download/smoke-crates.sh "$RUNNER_TEMP/smoke-crates-fixture.sh"
           sed -i 's/patch.crates-io./patch.fixture./g' "$RUNNER_TEMP/smoke-crates-fixture.sh"
           bash "$RUNNER_TEMP/smoke-crates-fixture.sh"
@@ -205,6 +213,33 @@ jobs:
           VERSION: ${{ needs.download.outputs.version }}
           VERDACCIO_VERSION: "6.11.4"
         run: bash .github/actions/intentional-release/download/smoke-npm.sh
+
+  homebrew:
+    name: Test the staged Homebrew formula (${{ matrix.runner }})
+    needs: download
+    if: needs.download.outputs.target == 'homebrew'
+    strategy:
+      fail-fast: false
+      matrix:
+        runner:
+          - ubuntu-latest
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: read
+    steps:
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: smoke-files-homebrew
+          path: ${{ runner.temp }}/staged
+      - name: Install and test the formula from a local tap
+        env:
+          STAGING_TAG: ${{ needs.download.outputs.staging-tag }}
+          INTENTIONAL_RELEASE_FILES: ${{ needs.download.outputs.archives == 'true' && format('{0}/staged/github-release', runner.temp) || '' }}
+        run: bash .github/actions/intentional-release/download/smoke-homebrew.sh
 
   action:
     name: Test the tagged GitHub Action

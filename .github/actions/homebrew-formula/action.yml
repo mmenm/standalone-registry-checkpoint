@@ -1,0 +1,42 @@
+name: Write the trial formula
+description: Writes a formula that installs the Linux archive from the GitHub Release.
+inputs:
+  release:
+    required: true
+  version:
+    required: true
+  files-directory:
+    required: true
+  output:
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        RELEASE: ${{ inputs.release }}
+        VERSION: ${{ inputs.version }}
+        FILES: ${{ inputs.files-directory }}
+        OUTPUT: ${{ inputs.output }}
+      run: |
+        sum="$(sha256sum "$FILES/app-linux.tar.gz" | cut -d' ' -f1)"
+        mkdir -p "$(dirname "$OUTPUT")"
+        cat > "$OUTPUT" <<RUBY
+        class StandaloneRegistryCheckpoint < Formula
+          desc "Scratch formula for the standalone release chain trial"
+          homepage "https://github.com/$GITHUB_REPOSITORY"
+          url "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE/app-linux.tar.gz"
+          sha256 "$sum"
+          version "$VERSION"
+
+          def install
+            bin.install "app"
+          end
+
+          test do
+            assert_match "standalone-registry-checkpoint $VERSION", shell_output("#{bin}/app")
+          end
+        end
+        RUBY
+        sed -i 's/^        //' "$OUTPUT"
+        cat "$OUTPUT"

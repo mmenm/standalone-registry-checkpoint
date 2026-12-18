@@ -30,6 +30,17 @@
         "registry": "http://127.0.0.1:15473/npm"
       }
     },
+    "homebrew": {
+      "kind": "homebrew",
+      "release_unit": "fixture",
+      "follows": [
+        "github-release"
+      ],
+      "consumer_path": {
+        "path": "Formula/standalone-registry-checkpoint.rb",
+        "repository": "mmenm/homebrew-registry-checkpoint"
+      }
+    },
     "github-action-major-tag": {
       "kind": "github-action-major-tag",
       "release_unit": "fixture",
@@ -52,10 +63,12 @@
     "smoked:github-release": "smoke.yml",
     "smoked:crates-io": "smoke.yml",
     "smoked:npm": "smoke.yml",
+    "smoked:homebrew": "smoke.yml",
     "smoked:github-action-major-tag": "smoke.yml",
     "published:github-release": "publish-github-release.yml",
     "published:crates-io": "publish-crates-io.yml",
     "published:npm": "publish-npm.yml",
+    "published:homebrew": "publish-homebrew.yml",
     "published:github-action-major-tag": "publish-github-action-major-tag.yml",
     "ran:install": "install.yml"
   }

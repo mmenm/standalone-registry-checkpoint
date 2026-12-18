@@ -119,6 +119,14 @@ jobs:
         env:
           BUILDS: "linux"
         run: bash .github/actions/intentional-release/builds/collect.sh
+      - name: Write the Homebrew formula
+        if: contains(fromJSON(env.TARGETS), 'homebrew')
+        uses: "./.github/actions/homebrew-formula"
+        with:
+          release: ${{ steps.describe.outputs.staging-tag }}
+          version: ${{ fromJSON(steps.describe.outputs.versions)['fixture'] }}
+          files-directory: ${{ env.STAGED }}/github-release
+          output: ${{ env.STAGED }}/homebrew/standalone-registry-checkpoint.rb
       - name: Set up Cargo 1.90.0
         if: contains(fromJSON(env.TARGETS), 'crates-io')
         uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master on 2026-11-15
