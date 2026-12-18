@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+### Fixes
+
+- Carry forward the scratch change after deliberate registry byte mismatches.
+
 ## 0.1.2
 
 ### Fixes
