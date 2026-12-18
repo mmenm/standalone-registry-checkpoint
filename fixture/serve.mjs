@@ -7,7 +7,7 @@ const version = JSON.parse(readFileSync("npm/one/package.json", "utf8")).version
 const publish = kind.endsWith("-publish");
 const npm = kind.startsWith("npm");
 const options = npm
-  ? { delay: mode === "timeout" ? 630 : 55, tarballDelay: 70 }
+  ? { delay: mode === "timeout" ? (process.env.GITHUB_RUN_ATTEMPT === "1" ? 900 : 0) : 55, tarballDelay: mode === "timeout" ? 0 : 70 }
   : { delay: 12, cargoDelay: 0 };
 const registry = await startRegistry({ ...options, port: 15473 });
 const npmPackages = ["@fixture/one", "@fixture/two"];
