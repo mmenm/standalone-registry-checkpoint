@@ -1,0 +1,26 @@
+name: Smoke test the trial archive
+description: Runs the extracted script and checks the version it prints.
+inputs:
+  target:
+    required: true
+  version:
+    required: true
+  files-directory:
+    required: true
+  archive-directory:
+    required: false
+    default: ""
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        ARCHIVE: ${{ inputs.archive-directory }}
+      run: |
+        out="$("$ARCHIVE/app")"
+        echo "$out"
+        test "$out" = "standalone-registry-checkpoint $VERSION"
+        delay=$(cat smoke-delay 2>/dev/null || echo 0)
+        echo "Smoke verified the staged archive. Holding for $delay seconds."
+        sleep "$delay"

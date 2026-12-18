@@ -1,0 +1,28 @@
+name: Install the published package
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Download the npm registry's observed state
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: fixture-npm-state
+          path: ${{ runner.temp }}/fixture-npm-state
+      - name: Install from the registry
+        run: |
+          source fixture/start.sh npm "$RUNNER_TEMP/fixture-npm-state/state.json"
+          work="$(mktemp -d)"
+          version="$(jq -r .version npm/one/package.json)"
+          npm install --prefix "$work" --registry="$FIXTURE_NPM" --ignore-scripts --no-audit --no-fund "@fixture/one@$version"
+          jq -e --arg version "$version" '.version == $version' "$work/node_modules/@fixture/one/package.json"
+          if [[ "$(cat fixture/mode)" == fail-hook && "$GITHUB_RUN_ATTEMPT" == 1 ]]; then
+            echo 'Injected hook failure after installing from the fixture.'
+            exit 1
+          fi

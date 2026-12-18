@@ -1,0 +1,24 @@
+$schema: https://intentional.foo/schemas/config.yml
+contract: contract-2
+release-units:
+  fixture:
+    path: .
+    projections:
+      - adapter: toml
+        file: Cargo.toml
+        pointer: /workspace/package/version
+        mode: committed
+      - adapter: toml
+        file: cli/Cargo.toml
+        pointer: /dependencies/fixture-core/version
+        mode: committed
+      - adapter: npm
+        file: npm/one/package.json
+        mode: committed
+      - adapter: npm
+        file: npm/two/package.json
+        mode: committed
+    tags:
+      primary:
+        role: primary
+        template: "{version}"

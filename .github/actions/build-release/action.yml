@@ -1,0 +1,24 @@
+name: Build the trial archive
+description: Writes app-linux.tar.gz, holding a script that prints the version in package.json.
+inputs:
+  target:
+    description: The build's name.
+    required: true
+  output-directory:
+    description: The folder to write the archive to.
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        TARGET: ${{ inputs.target }}
+        OUTPUT: ${{ inputs.output-directory }}
+      run: |
+        version="$(jq -r .version npm/one/package.json)"
+        work="$(mktemp -d)"
+        printf '#!/bin/sh\necho "standalone-registry-checkpoint %s"\n' "$version" > "$work/app"
+        chmod +x "$work/app"
+        mkdir -p "$OUTPUT"
+        tar -C "$work" --sort=name --mtime=@0 --owner=0 --group=0 -czf "$OUTPUT/app-$TARGET.tar.gz" app
+        ls -l "$OUTPUT"

@@ -1,0 +1,7 @@
+name: Scratch package check
+description: Exercise an action that can be pinned by its floating tag.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo 'Scratch Action ran.'
