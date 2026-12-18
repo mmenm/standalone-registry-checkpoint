@@ -1,6 +1,8 @@
 name: Install the published package
 on:
   workflow_call:
+  push:
+    tags: ['*']
 permissions:
   contents: read
 jobs:

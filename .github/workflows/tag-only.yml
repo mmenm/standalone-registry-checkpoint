@@ -1,0 +1,11 @@
+name: Tag-only example
+on:
+  push:
+    tags: ['*']
+permissions:
+  contents: read
+jobs:
+  example:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Tag-only example'
